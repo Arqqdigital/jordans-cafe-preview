@@ -1,31 +1,46 @@
-# Placeholder photos (to be replaced with the cafe's own)
-All from Pexels, free under the Pexels License. Downloaded 27 Nov 2026, cropped and re-saved as WebP.
-| File | Pexels photo |
-|---|---|
-| hero-wide.webp, hero-tall.webp | https://www.pexels.com/photo/a-woman-with-a-baby-walking-on-the-beach-near-the-st-michaels-mount-in-cornwall-england-27112869/ |
-| coffee.webp | https://www.pexels.com/photo/warm-cappuccino-with-latte-art-on-wooden-table-29450358/ |
-| panini.webp | https://www.pexels.com/photo/closeup-of-a-cut-toasted-sandwich-on-a-wooden-cutting-board-13689824/ |
-| burger.webp | https://www.pexels.com/photo/delicious-gourmet-burger-with-fries-close-up-28736411/ |
-| cake.webp | https://www.pexels.com/photo/close-up-shot-of-a-slice-of-chocolate-cake-on-a-plate-8813992/ |
-| icecream.webp | https://www.pexels.com/photo/hand-holding-ice-cream-over-beach-17244317/ |
+# Photo credits — Jordan's Cafe preview
 
-## Gallery (img/gallery/, each as a 560px thumbnail and a -lg 1400px version)
-All from Pexels, free under the Pexels License. Downloaded 27 Nov 2026.
-| File | Pexels photo |
+Downloaded 3 December 2026, cropped and re-saved as WebP.
+
+## The cafe's own / public photos of this cafe
+
+### From the cafe's Google Business photos
+(Google Maps place ID ChIJDc7Vjq7EakgR0amr9SfkAm8; images served from lh3.googleusercontent.com/grass-cs/…)
+
+| File | What it shows |
 |---|---|
-| breakfast.webp | https://www.pexels.com/photo/15352990/ (Full English breakfast with eggs, bacon and toast) |
-| barista-smile.webp | https://www.pexels.com/photo/4349736/ (Smiling barista in an apron holding a coffee) |
-| ice-cream-cone.webp | https://www.pexels.com/photo/23531335/ (Two scoops of ice cream in a waffle cone) |
-| interior-bright.webp | https://www.pexels.com/photo/28962555/ (Bright cafe interior with a long wooden table and plants) |
-| cappuccino.webp | https://www.pexels.com/photo/20066340/ (Cappuccino with latte art on a wooden table) |
-| mount.webp | https://www.pexels.com/photo/27112869/ (St Michael's Mount seen from the beach at Marazion) |
-| halloumi-salad.webp | https://www.pexels.com/photo/40607633/ (Grilled halloumi with a fresh salad) |
-| cake-counter.webp | https://www.pexels.com/photo/13413546/ (Cakes under glass domes on a cafe counter) |
-| barista-serving.webp | https://www.pexels.com/photo/3796810/ (Friendly barista serving a customer at the counter) |
-| brownie-cake.webp | https://www.pexels.com/photo/14160075/ (Slice of chocolate layer cake) |
-| cornish-beach.webp | https://www.pexels.com/photo/38679767/ (Sandy Cornish beach with cliffs and waves) |
-| ice-cream-tray.webp | https://www.pexels.com/photo/16560449/ (Row of colourful ice cream scoops) |
-| interior-cosy.webp | https://www.pexels.com/photo/18977451/ (Cosy cafe interior with wooden tables and warm lighting) |
-| coffee-served.webp | https://www.pexels.com/photo/6612654/ (Barista serving cups of coffee on a wooden counter) |
-| dog-cafe.webp | https://www.pexels.com/photo/5812085/ (Dog sitting at a cafe table (dogs welcome)) |
-| cakes-display.webp | https://www.pexels.com/photo/9828855/ (Cakes and bakes in a glass display counter) |
+| hero-wide.webp | St Michael's Mount and the waves at Marazion beach |
+| hero-tall.webp | The Mount seen from the station car park beside the cafe |
+| coffee.webp | Latte with latte art and a hot chocolate |
+| panini.webp | Toasted panini in a takeaway box |
+| cake.webp | Chocolate cakes, with the Mount in the background |
+| icecream.webp | Roskilly's ice cream cabinet inside the cafe |
+| gallery/interior-bright.webp | Counter and gift shelves |
+| gallery/mount.webp | St Michael's Mount across the water |
+| gallery/halloumi-salad.webp | Salad box with falafel and hummus |
+| gallery/cornish-beach.webp | The causeway to St Michael's Mount |
+| gallery/ice-cream-tray.webp | Ice cream cabinet in the shop |
+| gallery/interior-cosy.webp | Covered veranda seating |
+| gallery/coffee-served.webp | Takeaway coffee cup |
+
+### From Tripadvisor traveller photos of Jordan's Cafe
+https://www.tripadvisor.co.uk/Restaurant_Review-g735760-d3456778-Reviews-Jordan_s_Cafe-Marazion_Cornwall_England.html
+
+| File | Tripadvisor media | What it shows |
+|---|---|---|
+| burger.webp | photo-o/17/2b/37/75/jordan-s-cafe.jpg | Fried chicken burger in a focaccia bun |
+| gallery/breakfast.webp | photo-o/2b/d1/93/14/caption.jpg | Breakfast boxes |
+| gallery/ice-cream-cone.webp | photo-o/18/31/ac/f9/dsc-0745-largejpg.jpg | Ice cream cone by the beach |
+| gallery/cake-counter.webp | photo-o/17/2b/37/78/jordan-s-cafe.jpg | Traybakes |
+| gallery/brownie-cake.webp | photo-o/16/d8/33/d8/jordan-s-cafe.jpg | Layered cake |
+| gallery/cakes-display.webp | photo-o/17/2b/37/76/jordan-s-cafe.jpg | Scones, jam and cream |
+
+## Stock placeholders still in use (Pexels)
+These slots had no suitable real photo (no clear team shot without a close identifiable face, and no dogs-welcome photo without customers).
+
+| File | Pexels |
+|---|---|
+| gallery/barista-smile.webp | https://www.pexels.com/photo/happy-ethnic-female-barista-offering-coffee-in-paper-cup-4349736/ |
+| gallery/barista-serving.webp | https://www.pexels.com/photo/delighted-black-female-barista-serving-coffee-in-cup-in-cafe-3796810/ |
+| gallery/cappuccino.webp | https://www.pexels.com/photo/a-cup-of-cappuccino-with-latte-art-standing-on-a-table-20066340/ |
+| gallery/dog-cafe.webp | https://www.pexels.com/photo/dog-sitting-at-table-in-cafe-5812085/ |
